@@ -1,29 +1,29 @@
 {
-  "name": "noknok brain 0.63 (Waveshare ESP32-S3-Zero) - factory reset",
-  "version": "0.63",
+  "name": "noknok brain 0.65 (Waveshare ESP32-S3-Zero) - factory reset",
+  "version": "0.65",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "noknok-brain-s3-zero-0.63-cp8a92441-boot.bin",
+          "path": "noknok-brain-s3-zero-0.65-cp22f8155-boot.bin",
           "offset": 0
         },
         {
-          "path": "noknok-brain-s3-zero-0.63-cp8a92441-nvs-blank.bin",
+          "path": "noknok-brain-s3-zero-0.65-cp22f8155-nvs-blank.bin",
           "offset": 36864
         },
         {
-          "path": "noknok-brain-s3-zero-0.63-cp8a92441-otadata.bin",
+          "path": "noknok-brain-s3-zero-0.65-cp22f8155-otadata.bin",
           "offset": 57344
         },
         {
-          "path": "noknok-brain-s3-zero-0.63-cp8a92441-app.bin",
+          "path": "noknok-brain-s3-zero-0.65-cp22f8155-app.bin",
           "offset": 65536
         },
         {
-          "path": "noknok-brain-s3-zero-0.63-cp8a92441-fs.bin",
+          "path": "noknok-brain-s3-zero-0.65-cp22f8155-fs.bin",
           "offset": 3211264
         }
       ]

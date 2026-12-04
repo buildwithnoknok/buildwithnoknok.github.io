@@ -1,7 +1,7 @@
-4957c340208f9ad5540c1ee745889ede7fe75bba0133301af1f3a6db98aa3628  noknok-brain-s3-zero-0.63-cp8a92441-boot.bin
-7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f  noknok-brain-s3-zero-0.63-cp8a92441-otadata.bin
-29fe4ee741d26ce7460ed4d3562992469e0763ec47e2dfc77d1f4b20a8276a8d  noknok-brain-s3-zero-0.63-cp8a92441-app.bin
-27b52b932631c4e8d436e0f0ac19a907f2031df81f03291d9e9a2fab28c98b0a  noknok-brain-s3-zero-0.63-cp8a92441-fs.bin
-1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410  noknok-brain-s3-zero-0.63-cp8a92441-nvs-blank.bin
-a3c8a801177fa8fd3bd365d9a29d96aa6965cf1f841851b7119d6aeaf2e5b240  manifest-recovery.json
-3a123e5cdee905cec0c31820644c1b70985f58c10df8fdb3b83d3ce97928e878  manifest-wipe.json
+49250c11b7f1a1fb8021d31e7dd6245b044cf902716450d6ba80dbe16bb90590  noknok-brain-s3-zero-0.65-cp22f8155-boot.bin
+7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f  noknok-brain-s3-zero-0.65-cp22f8155-otadata.bin
+afe797e9c446affca7ff943c7afbcabdfe06a475ce8a6832ca4b86701c526ba8  noknok-brain-s3-zero-0.65-cp22f8155-app.bin
+81a2d464a50ead453ff0c8bc48d1ce16e3f8e9c8e5317eb5d55c0dbf5544c682  noknok-brain-s3-zero-0.65-cp22f8155-fs.bin
+1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410  noknok-brain-s3-zero-0.65-cp22f8155-nvs-blank.bin
+3b672aefb82bbb09ce131947a4e5f5453f4f2bd90d917a572d20a4247b4bf958  manifest-recovery.json
+afff85bea8c9289076850b30ab37c49e355eec863570a073b53deeb9b347b11d  manifest-wipe.json

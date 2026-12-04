@@ -1,17 +1,17 @@
 {
-  "image": "noknok-brain-s3-devkitc-0.63-cp8a92441",
+  "image": "noknok-brain-s3-devkitc-0.65-cp22f8155",
   "board": "devkitc",
-  "code_version": "0.63",
-  "brain_pico_commit": "9bc75599421d785632c45e5a3bdd30ea3a3897b0",
+  "code_version": "0.65",
+  "brain_pico_commit": "ff81d3e004df3431fc79bfd5c761b364d485da55",
   "dirty": false,
-  "built_from_commit_time": 1796398498,
+  "built_from_commit_time": 1796422310,
   "circuitpython": {
-    "commit": "8a92441725222be40f2b3ae5649dccd150859588",
+    "commit": "22f81551737c1cd05fdcc5249825b8645af2cc67",
     "board": "espressif_esp32s3_devkitc_1_n8r8",
-    "firmware_bin_sha256": "bf3a3c8046e48afeb54b39b2718549b17cf777825630003c564f0cf0fba4d4f1",
-    "flags": "CIRCUITPY_USB_HOST=1 CIRCUITPY_MAX3421E=0, console UART0 GPIO43/44"
+    "firmware_bin_sha256": "e87f5fa33f58bca4332e0f6e83f8915cc70a7dde54f3faf64dd4e4af8c7b5111",
+    "flags": "upstream board config (USB host on), console UART0 GPIO43/44"
   },
-  "mpy_cross": "CircuitPython 11.0.0-beta.0-54-g8a9244172 on 2026-12-04; mpy-cross emitting mpy v6.3",
+  "mpy_cross": "CircuitPython 11.0.0-beta.0-64-g22f815517 on 2026-12-04; mpy-cross emitting mpy v6.3",
   "partitions": {
     "nvs": {
       "offset": "0x9000",
@@ -45,35 +45,35 @@
   "parts": [
     {
       "part": "boot",
-      "file": "noknok-brain-s3-devkitc-0.63-cp8a92441-boot.bin",
+      "file": "noknok-brain-s3-devkitc-0.65-cp22f8155-boot.bin",
       "offset": "0x0",
       "size": 36864,
-      "sha256": "b5b55df3ad5f1f6454ecd4dadeebbca3c6e5815fa2668a83c43f50c1dad18166"
+      "sha256": "67876522cd157964a1a22cf9dcbf34e3ba604566c4a44bbd3b147f609e14deba"
     },
     {
       "part": "otadata",
-      "file": "noknok-brain-s3-devkitc-0.63-cp8a92441-otadata.bin",
+      "file": "noknok-brain-s3-devkitc-0.65-cp22f8155-otadata.bin",
       "offset": "0xe000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     {
       "part": "app",
-      "file": "noknok-brain-s3-devkitc-0.63-cp8a92441-app.bin",
+      "file": "noknok-brain-s3-devkitc-0.65-cp22f8155-app.bin",
       "offset": "0x10000",
-      "size": 2060128,
-      "sha256": "b1f40ea53a07920a524cddddeb27e2d19fb0c00acf63d7e2f929bf359ba753d0"
+      "size": 2057552,
+      "sha256": "e4bf9abf72e6cdb791ab9cc5435a8be39cb627badfcb1301f42a0237f81892b1"
     },
     {
       "part": "fs",
-      "file": "noknok-brain-s3-devkitc-0.63-cp8a92441-fs.bin",
+      "file": "noknok-brain-s3-devkitc-0.65-cp22f8155-fs.bin",
       "offset": "0x450000",
-      "size": 315392,
-      "sha256": "40759c6287f6c442ca9df9289239b95303b6f68fda78d063e5b02632e8ac43e5"
+      "size": 323584,
+      "sha256": "85d27e6938257937d06a3cbe01d2e6203d89712f085b14d129fc0fe795d91347"
     },
     {
       "part": "nvs-blank",
-      "file": "noknok-brain-s3-devkitc-0.63-cp8a92441-nvs-blank.bin",
+      "file": "noknok-brain-s3-devkitc-0.65-cp22f8155-nvs-blank.bin",
       "offset": "0x9000",
       "size": 20480,
       "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
@@ -92,8 +92,8 @@
     "fs",
     "nvs-blank"
   ],
-  "fat": "FAT16, 1 FAT, 7489 clusters of 512 B, 308 KB written of 3776 KB",
-  "fs_image_sha256": "d7371e749ca269eaac2cc56d954faea0e5acfd67fe390b1bfd1ef355c8a4d132",
+  "fat": "FAT16, 1 FAT, 7489 clusters of 512 B, 316 KB written of 3776 KB",
+  "fs_image_sha256": "518a7b7b8f19ccc63a322bf36aaeed5bcbfdb96b4c5ca2a53dcfe21343dbf7be",
   "files": [
     {
       "path": ".fseventsd/no_log",
@@ -297,8 +297,8 @@
     },
     {
       "path": "noknok.mpy",
-      "size": 68034,
-      "sha256": "7cbb47246bac4c77de6ed79188bc80fd01e9dcaa88040b3dfae9d7280d634ade"
+      "size": 68179,
+      "sha256": "a48b80df2c3c1f66441cbdea40b7ce0d96b38e46ba32b122cd45b189e327dd7b"
     },
     {
       "path": "noknok_ble.mpy",
@@ -322,13 +322,18 @@
     },
     {
       "path": "noknok_fetch.mpy",
-      "size": 2124,
-      "sha256": "ae209864a88e3be31e0520e0ec807b972b8db5aff46bab73387278ae7bdd33f2"
+      "size": 2429,
+      "sha256": "3cb078955a76b53bfc941a7cb52a0b395e83cae6978106c4fd9f4ba6aaf19b09"
+    },
+    {
+      "path": "noknok_install.mpy",
+      "size": 5637,
+      "sha256": "1c7fa885ece074b0ebef321ce4182856e6ed3e47f1b09ae5226e79a757f952b2"
     },
     {
       "path": "noknok_main.mpy",
-      "size": 45650,
-      "sha256": "b2a3aa3678663aa103fd765ad8d6e7cce79daaf040f417d96540b15386549e06"
+      "size": 48603,
+      "sha256": "0b51d994824d349d39159f3c38effb854367b4ae3bb6e0ec762448e9018cc1bb"
     },
     {
       "path": "noknok_rpc.mpy",
@@ -387,8 +392,8 @@
     },
     {
       "path": "noknok_usb.mpy",
-      "size": 9528,
-      "sha256": "c3b4daf15e0e107a3e0f0501180e4f719f13faf9f6735c8419b4c7c50aaeb53c"
+      "size": 10110,
+      "sha256": "db2adbe271352072f47a64cf58388dd93c873e10ce95e5bffb1bac203fe2d528"
     },
     {
       "path": "safemode.py",
