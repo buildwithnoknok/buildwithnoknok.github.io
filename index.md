@@ -23,6 +23,11 @@ You want to use noknok modules to build a product, prototype, or kit and program
 
 **Start here:**
 
+- **Want to vibecode your own product?** 🤖  
+  Point your AI assistant (ChatGPT, Claude, Gemini, ...) at the URL below. It then knows everything it needs to start building a noknok product with you: the modules and their Python API, the product manifest, rules, example products, and how to check and publish the result.  
+  → [`https://raw.githubusercontent.com/buildwithnoknok/Ecosystem/main/software/agent-guide/llms.txt`](https://raw.githubusercontent.com/buildwithnoknok/Ecosystem/main/software/agent-guide/llms.txt)  
+  Tip: ask it to read `llms-full.txt` (linked there), the whole guide in one file.
+
 - **Python library and example scripts**  
   [`noknok.py`](https://github.com/buildwithnoknok/brain-Pico/tree/main/software) — the Conductor library that runs on the Pico. Includes drivers for all I²C modules, enumeration, roles, and test scripts.
 
