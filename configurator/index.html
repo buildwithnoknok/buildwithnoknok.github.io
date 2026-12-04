@@ -153,6 +153,17 @@
         positions yourself.</div>
     </div>
 
+    <div>
+      <label>Edge rounding</label>
+      <div class="row" style="align-items:center;gap:10px;">
+        <span class="note" style="white-space:nowrap;margin:0;min-width:84px;"><b id="edgeRVal">3.0 mm</b></span>
+        <input id="edgeR" type="range" min="0" max="5" step="0.5" value="3" />
+      </div>
+      <div class="note">Rounds the box's outer corners (0 = square). The front and back face edges get a
+        smaller round, up to 1.5 mm. Up to 5 mm keeps latches, power slots and dovetails on the straight
+        wall. Joining two boxes? Use the same value on both.</div>
+    </div>
+
     <hr/>
     <button class="primary" id="generate" disabled>Generate 3D box</button>
     <button class="primary" id="download" disabled style="background:#3a4050;color:var(--ink);">Download STL (both covers)</button>
@@ -163,6 +174,22 @@
     <button id="dlDome" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ reference dome lid (print translucent)</button>
     <button id="dlDomeHoney" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ honeycomb dome lid (any filament)</button>
     <button id="dlDiffuser" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ inner diffuser (optional, thin white)</button>
+<button id="dlMushStem" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: mushroom stem (white)</button>
+<button id="dlMushCap" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: mushroom cap (red)</button>
+<button id="dlMushDiff" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: mushroom diffuser (optional, thin white)</button>
+<button id="dlFlute" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: flute lamp (one print)</button>
+<button id="dlFluteDiff" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: flute tall diffuser (optional, thin white)</button>
+<button id="dlFacet" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: facet globe (one print)</button>
+<button id="dlFacetDiff" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: facet globe diffuser (optional, thin white)</button>
+<button id="dlRocketBody" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: kids rocket body (with fins)</button>
+<button id="dlRocketNose" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: kids rocket nose cone</button>
+<button id="dlStars" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: moon and stars lantern</button>
+<button id="dlCar" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: police car</button>
+<button id="dlHeroHead" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: hero lamp head</button>
+<button id="dlHeroFace" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: hero lamp face plate (thin white)</button>
+<button id="dlHeroBody" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: hero lamp body</button>
+<button id="dlHeroAsm" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: hero lamp ASSEMBLED (preview only)</button>
+<button id="dlEgg" disabled style="display:none;width:100%;margin-top:6px;background:#0d0f13;color:var(--ink);border:1px solid #2a2f3a;border-radius:8px;padding:8px;cursor:pointer;font-size:12px;">⬇ shade: red egg (voronoi)</button>
     <div class="note">Both covers are separate bodies in the file — in your slicer use “Split to
       objects/parts” to print or colour them independently, or grab each cover on its own above.</div>
     <div class="note">
