@@ -1,10 +1,10 @@
 {
-  "image": "noknok-brain-s3-zero-0.65-cp22f8155",
+  "image": "noknok-brain-s3-zero-0.68-cp22f8155",
   "board": "zero",
-  "code_version": "0.65",
-  "brain_pico_commit": "ff81d3e004df3431fc79bfd5c761b364d485da55",
+  "code_version": "0.68",
+  "brain_pico_commit": "1f0a47e55ea8d54d282c1c3b71fb06dad7c46524",
   "dirty": false,
-  "built_from_commit_time": 1796422310,
+  "built_from_commit_time": 1796426002,
   "circuitpython": {
     "commit": "22f81551737c1cd05fdcc5249825b8645af2cc67",
     "board": "waveshare_esp32_s3_zero",
@@ -41,35 +41,35 @@
   "parts": [
     {
       "part": "boot",
-      "file": "noknok-brain-s3-zero-0.65-cp22f8155-boot.bin",
+      "file": "noknok-brain-s3-zero-0.68-cp22f8155-boot.bin",
       "offset": "0x0",
       "size": 36864,
       "sha256": "49250c11b7f1a1fb8021d31e7dd6245b044cf902716450d6ba80dbe16bb90590"
     },
     {
       "part": "otadata",
-      "file": "noknok-brain-s3-zero-0.65-cp22f8155-otadata.bin",
+      "file": "noknok-brain-s3-zero-0.68-cp22f8155-otadata.bin",
       "offset": "0xe000",
       "size": 8192,
-      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+      "sha256": "4187e23640ddb4d9e00a91376d2df4aec3b0316e51b2f8f784bd43df49ce8ba9"
     },
     {
       "part": "app",
-      "file": "noknok-brain-s3-zero-0.65-cp22f8155-app.bin",
+      "file": "noknok-brain-s3-zero-0.68-cp22f8155-app.bin",
       "offset": "0x10000",
       "size": 1944528,
       "sha256": "afe797e9c446affca7ff943c7afbcabdfe06a475ce8a6832ca4b86701c526ba8"
     },
     {
       "part": "fs",
-      "file": "noknok-brain-s3-zero-0.65-cp22f8155-fs.bin",
+      "file": "noknok-brain-s3-zero-0.68-cp22f8155-fs.bin",
       "offset": "0x310000",
-      "size": 311296,
-      "sha256": "81a2d464a50ead453ff0c8bc48d1ce16e3f8e9c8e5317eb5d55c0dbf5544c682"
+      "size": 315392,
+      "sha256": "0988e68c0a8f8cc4cd190a75fb2bbca7974511285d9fb4942594ff725e20e625"
     },
     {
       "part": "nvs-blank",
-      "file": "noknok-brain-s3-zero-0.65-cp22f8155-nvs-blank.bin",
+      "file": "noknok-brain-s3-zero-0.68-cp22f8155-nvs-blank.bin",
       "offset": "0x9000",
       "size": 20480,
       "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
@@ -88,8 +88,8 @@
     "fs",
     "nvs-blank"
   ],
-  "fat": "FAT12, 1 FAT, 1881 clusters of 512 B, 304 KB written of 960 KB",
-  "fs_image_sha256": "e31bda244f38e8168a0b23549913352162fe4ee1b32f08aebdeea5ee2f91184d",
+  "fat": "FAT12, 1 FAT, 1881 clusters of 512 B, 308 KB written of 960 KB",
+  "fs_image_sha256": "3686a457a850ccc549de71b02e0d29023cee1665d03ff8008bb58c7798c3444a",
   "files": [
     {
       "path": ".fseventsd/no_log",
@@ -293,8 +293,8 @@
     },
     {
       "path": "noknok.mpy",
-      "size": 68179,
-      "sha256": "a48b80df2c3c1f66441cbdea40b7ce0d96b38e46ba32b122cd45b189e327dd7b"
+      "size": 70081,
+      "sha256": "194a6ce792ebd497b4a5713084ce8a06a2f1a6ec929529b6dcb49e13e1182050"
     },
     {
       "path": "noknok_ble.mpy",
@@ -313,8 +313,8 @@
     },
     {
       "path": "noknok_feeds.mpy",
-      "size": 5823,
-      "sha256": "7971523620f94d9f81b34dcc3391c8f64d2dc52432b7019bb641fc39dbf3aa44"
+      "size": 5971,
+      "sha256": "22040afd3b18751a33e409c159e6d156281631274fbd758d8c24b07885d5781f"
     },
     {
       "path": "noknok_fetch.mpy",
@@ -328,8 +328,8 @@
     },
     {
       "path": "noknok_main.mpy",
-      "size": 48603,
-      "sha256": "0b51d994824d349d39159f3c38effb854367b4ae3bb6e0ec762448e9018cc1bb"
+      "size": 49554,
+      "sha256": "e0540857c659b6cf17086549a69302849a9fc056764d3a53ba18daca225b8471"
     },
     {
       "path": "noknok_rpc.mpy",
