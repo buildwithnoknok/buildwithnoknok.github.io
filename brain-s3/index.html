@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!--
+SPDX-FileCopyrightText: 2026 noknok (Christopher Houben)
+SPDX-License-Identifier: MIT
+
+DEV-322 (TEST): board chooser for the ESP32-S3 brain repair page. The pages per board are
+the build output of brain-Pico tools/image/build_brain_s3.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>noknok ESP32-S3 brain repair (TEST)</title>
+<style>
+  body { font-family: Inter, system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+  h1 { color: #8B00F3; margin-bottom: .2rem; }
+  .box { border: 1px solid #ddd; border-radius: 10px; padding: 1rem 1.2rem; margin: 1.2rem 0; }
+  .box h2 { margin-top: 0; font-size: 1.15rem; }
+  .test { background: #ffecec; border-color: #e05a5a; }
+  a.board { display: block; border: 1px solid #8B00F3; border-radius: 8px; padding: .7rem 1rem; margin: .6rem 0; color: #8B00F3; text-decoration: none; font-weight: 600; }
+  a.board span { display: block; font-weight: 400; color: #555; font-size: .9rem; }
+  small { color: #666; }
+</style>
+</head>
+<body>
+<h1>Repair an ESP32-S3 noknok brain</h1>
+
+<div class="box test">
+<h2>TEST PAGE - not a product</h2>
+<p>The ESP32-S3 brain is an experiment, not a noknok product, and this page is for testing only.
+Use it only on an ESP32-S3 board you are happy to experiment with. Your noknok products run on the
+Raspberry Pi Pico 2 W brain: never use this page for those (a Pico 2 W brain is repaired with
+the <a href="https://github.com/buildwithnoknok/brain-Pico/releases/latest">brain image from the releases page</a>).</p>
+</div>
+
+<p>Which board is your brain?</p>
+<a class="board" href="devkitc/">ESP32-S3-DevKitC-1 (N8R8)
+  <span>Espressif dev board, 8 MB flash, two USB ports, BOOT + RESET buttons.</span></a>
+<a class="board" href="zero/">Waveshare ESP32-S3-Zero
+  <span>Small board, 4 MB flash, one USB-C port, BOOT + RESET buttons. Not tested on hardware yet.</span></a>
+
+<p><small>Open source: <a href="https://github.com/buildwithnoknok/brain-Pico">github.com/buildwithnoknok/brain-Pico</a>
+(tools/image). Safety and licence: <a href="https://buildwithnoknok.github.io/safety-and-license/">buildwithnoknok.github.io/safety-and-license</a>.
+Built with the help of AI.</small></p>
+</body>
+</html>

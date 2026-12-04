@@ -1,0 +1,32 @@
+{
+  "name": "noknok brain 0.63 (ESP32-S3-DevKitC-1) - factory reset",
+  "version": "0.63",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "noknok-brain-s3-devkitc-0.63-cp8a92441-boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "noknok-brain-s3-devkitc-0.63-cp8a92441-nvs-blank.bin",
+          "offset": 36864
+        },
+        {
+          "path": "noknok-brain-s3-devkitc-0.63-cp8a92441-otadata.bin",
+          "offset": 57344
+        },
+        {
+          "path": "noknok-brain-s3-devkitc-0.63-cp8a92441-app.bin",
+          "offset": 65536
+        },
+        {
+          "path": "noknok-brain-s3-devkitc-0.63-cp8a92441-fs.bin",
+          "offset": 4521984
+        }
+      ]
+    }
+  ]
+}

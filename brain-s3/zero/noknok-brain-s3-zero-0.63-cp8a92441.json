@@ -1,0 +1,405 @@
+{
+  "image": "noknok-brain-s3-zero-0.63-cp8a92441",
+  "board": "zero",
+  "code_version": "0.63",
+  "brain_pico_commit": "9bc75599421d785632c45e5a3bdd30ea3a3897b0",
+  "dirty": false,
+  "built_from_commit_time": 1796398498,
+  "circuitpython": {
+    "commit": "8a92441725222be40f2b3ae5649dccd150859588",
+    "board": "waveshare_esp32_s3_zero",
+    "firmware_bin_sha256": "15c4e6371fef9a2449057798451fef57bb3631d3147ec0bd286cfc72e61c4288",
+    "flags": "CIRCUITPY_USB_HOST=1 CIRCUITPY_MAX3421E=0, console UART0 GPIO43/44"
+  },
+  "mpy_cross": "CircuitPython 11.0.0-beta.0-54-g8a9244172 on 2026-12-04; mpy-cross emitting mpy v6.3",
+  "partitions": {
+    "nvs": {
+      "offset": "0x9000",
+      "size": 20480
+    },
+    "otadata": {
+      "offset": "0xe000",
+      "size": 8192
+    },
+    "ota_0": {
+      "offset": "0x10000",
+      "size": 2883584
+    },
+    "uf2": {
+      "offset": "0x2d0000",
+      "size": 262144
+    },
+    "ffat": {
+      "offset": "0x310000",
+      "size": 983040
+    }
+  },
+  "fs_partition": {
+    "offset": "0x310000",
+    "size": 983040
+  },
+  "parts": [
+    {
+      "part": "boot",
+      "file": "noknok-brain-s3-zero-0.63-cp8a92441-boot.bin",
+      "offset": "0x0",
+      "size": 36864,
+      "sha256": "4957c340208f9ad5540c1ee745889ede7fe75bba0133301af1f3a6db98aa3628"
+    },
+    {
+      "part": "otadata",
+      "file": "noknok-brain-s3-zero-0.63-cp8a92441-otadata.bin",
+      "offset": "0xe000",
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "part": "app",
+      "file": "noknok-brain-s3-zero-0.63-cp8a92441-app.bin",
+      "offset": "0x10000",
+      "size": 1947120,
+      "sha256": "29fe4ee741d26ce7460ed4d3562992469e0763ec47e2dfc77d1f4b20a8276a8d"
+    },
+    {
+      "part": "fs",
+      "file": "noknok-brain-s3-zero-0.63-cp8a92441-fs.bin",
+      "offset": "0x310000",
+      "size": 303104,
+      "sha256": "27b52b932631c4e8d436e0f0ac19a907f2031df81f03291d9e9a2fab28c98b0a"
+    },
+    {
+      "part": "nvs-blank",
+      "file": "noknok-brain-s3-zero-0.63-cp8a92441-nvs-blank.bin",
+      "offset": "0x9000",
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    }
+  ],
+  "recovery_writes": [
+    "boot",
+    "otadata",
+    "app",
+    "fs"
+  ],
+  "wipe_writes": [
+    "boot",
+    "otadata",
+    "app",
+    "fs",
+    "nvs-blank"
+  ],
+  "fat": "FAT12, 1 FAT, 1881 clusters of 512 B, 296 KB written of 960 KB",
+  "fs_image_sha256": "3b6a3933b5e2cb00b4c6f0441952b2f8cb0f75806f308f6ebca32463a41cba75",
+  "files": [
+    {
+      "path": ".fseventsd/no_log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "boot.py",
+      "size": 4637,
+      "sha256": "b23a7ac94cccd5847037aeec8107dae4113c8cd34c3dc290f67b4e53b562c9e5"
+    },
+    {
+      "path": "code.py",
+      "size": 711,
+      "sha256": "26505a3826e1486a8bc3ea9b2576bf69bc25b309b48157e88dce7f90e2af5367"
+    },
+    {
+      "path": "lib/README.md",
+      "size": 1048,
+      "sha256": "cbc08413cc1763930997b0bfbcc5a64942f9ca1de686cf6d6ed6d0b3c2ef9327"
+    },
+    {
+      "path": "lib/adafruit_ble/__init__.mpy",
+      "size": 3115,
+      "sha256": "c2daa09a2f2f8cbec02def276a01ac76953b04c4f97255e03dd8d69bb9fe46cf"
+    },
+    {
+      "path": "lib/adafruit_ble/advertising/__init__.mpy",
+      "size": 3385,
+      "sha256": "803aeddf7a17ead4a797c2fe4ace1a6d71bb9f767407aebeb9bafe7bcc576376"
+    },
+    {
+      "path": "lib/adafruit_ble/advertising/adafruit.mpy",
+      "size": 617,
+      "sha256": "7624ab216ec3f0be61e7b3f08debcd92628fd17d39c01f5addb333f6fffc91eb"
+    },
+    {
+      "path": "lib/adafruit_ble/advertising/standard.mpy",
+      "size": 4769,
+      "sha256": "490c7a21f175e3ffd8ec128473cd62ebf59bde0048d005b4b63a2aeb576e3788"
+    },
+    {
+      "path": "lib/adafruit_ble/attributes/__init__.mpy",
+      "size": 388,
+      "sha256": "a4db8fc028eaa4f8eb8ae8a2741741cb8b2f7d3aa8407adddc2813ac8b85d2fa"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/__init__.mpy",
+      "size": 2182,
+      "sha256": "a0a3a494e29f415cc9d375d50edb7c6aa99f0371a391ab2645416e593bd1a5af"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/float.mpy",
+      "size": 822,
+      "sha256": "327e35688f58136bbc0473917d45671b5511514ad0374dcace1627b0b11c407d"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/int.mpy",
+      "size": 1705,
+      "sha256": "88ca617be7e63aa1e7208c3d9ced5cf9b45c0cd9b31697fa573f1932f900f3ac"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/json.mpy",
+      "size": 974,
+      "sha256": "aa4fdfe47b6083ab5817f445046d06987fce21c1bb620bf5c05adb7e13026e49"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/stream.mpy",
+      "size": 1369,
+      "sha256": "8320d58b94a15a294fcc2c93b02151649fc6d3ade65f0256c1e1434d7846b6d1"
+    },
+    {
+      "path": "lib/adafruit_ble/characteristics/string.mpy",
+      "size": 1059,
+      "sha256": "16fd7ecd6bda45aca85a3418016571f2af394a3e2e31e4a6d9d18ec2b84cfffb"
+    },
+    {
+      "path": "lib/adafruit_ble/services/__init__.mpy",
+      "size": 784,
+      "sha256": "cd6f91256573ca6d45969bd1e664e7f1936069784061228dbb65097a56f4e8bf"
+    },
+    {
+      "path": "lib/adafruit_ble/services/circuitpython.mpy",
+      "size": 669,
+      "sha256": "5fa6e9a6f61e901cb1962cdda62cef36b6f368f7040bbfbdb4a5a835bd843259"
+    },
+    {
+      "path": "lib/adafruit_ble/services/microbit.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lib/adafruit_ble/services/nordic.mpy",
+      "size": 1153,
+      "sha256": "bf3f134155d4483afcfec4fd45c888911674a6c5e9d47514291c2de1b0e9cfc8"
+    },
+    {
+      "path": "lib/adafruit_ble/services/sphero.mpy",
+      "size": 282,
+      "sha256": "dd7f30181ce79c2bd5b7b5776de0d79fe08c59075bac69fd77ea1f6b3d59f66c"
+    },
+    {
+      "path": "lib/adafruit_ble/services/standard/__init__.mpy",
+      "size": 1103,
+      "sha256": "ce823a55ee3e4c44e73d66baed8f6e15c498c9ce2fdf4be7069c4dc29a455b5b"
+    },
+    {
+      "path": "lib/adafruit_ble/services/standard/device_info.mpy",
+      "size": 1126,
+      "sha256": "a1289de6df5c8eabf88edec859f71a9355322781ca74334491f55762248cd6b3"
+    },
+    {
+      "path": "lib/adafruit_ble/services/standard/hid.mpy",
+      "size": 3726,
+      "sha256": "f2afb89e832e42bc4610629d52b2c10b936616baf8932ed59539be8560d53280"
+    },
+    {
+      "path": "lib/adafruit_ble/uuid/__init__.mpy",
+      "size": 697,
+      "sha256": "10b55a97977fa83558437cb7de9974e92097870baff68fb1ea6d3460165bdf4e"
+    },
+    {
+      "path": "lib/adafruit_connection_manager.mpy",
+      "size": 3538,
+      "sha256": "ce9fcb2120c883a00b3c17913653a00f7ead9db65d37100ae27c897ac7622319"
+    },
+    {
+      "path": "lib/adafruit_httpserver/__init__.mpy",
+      "size": 1622,
+      "sha256": "b315efb6108537644b1a2efdc78b56a1067725ec0d4dc841bb4f28ea46a7ed88"
+    },
+    {
+      "path": "lib/adafruit_httpserver/authentication.mpy",
+      "size": 849,
+      "sha256": "7734429e1105caa42ac123c8307a1c4c2146c0a045436c358f304fe1c0acad92"
+    },
+    {
+      "path": "lib/adafruit_httpserver/exceptions.mpy",
+      "size": 779,
+      "sha256": "3281b601cc526630f7003a814cfa9641feffb0b5a3047b3a9274da3f29cdec0b"
+    },
+    {
+      "path": "lib/adafruit_httpserver/headers.mpy",
+      "size": 1146,
+      "sha256": "259e0b09c2de1d2992d0e20916f0a64bdb5f15fd9a205f1575001371e0fae08a"
+    },
+    {
+      "path": "lib/adafruit_httpserver/interfaces.mpy",
+      "size": 1897,
+      "sha256": "f1f491d1ae1d1990f87ec2ea5e326f5fb6e13dadd2e6e7182d4afe98d72f69d6"
+    },
+    {
+      "path": "lib/adafruit_httpserver/methods.mpy",
+      "size": 155,
+      "sha256": "fca53636607f862974b3a3241004d422054a62ac448b86537ca1f614ae0aa5cc"
+    },
+    {
+      "path": "lib/adafruit_httpserver/mime_types.mpy",
+      "size": 3445,
+      "sha256": "e598ec3d68e046b0b74f8cc26e2b370c4a55aa86dfac4eea62f13d8177199871"
+    },
+    {
+      "path": "lib/adafruit_httpserver/request.mpy",
+      "size": 3819,
+      "sha256": "5b12586976d374a762639ca69d644ebebb28c5dcd3dda39fafea45767983ff38"
+    },
+    {
+      "path": "lib/adafruit_httpserver/response.mpy",
+      "size": 9105,
+      "sha256": "b1018a10a10879c3bd6b91260d1ce2a1fdad545ef74c975288e7791c900bcbf1"
+    },
+    {
+      "path": "lib/adafruit_httpserver/route.mpy",
+      "size": 1658,
+      "sha256": "b23debb7b14ede5431f6527a5354325e1ee90464185f2a602c62144abb91d693"
+    },
+    {
+      "path": "lib/adafruit_httpserver/server.mpy",
+      "size": 6224,
+      "sha256": "b7ebb0d8f65db05b682c7b127aed013a444d70f72d6c869a13abf2b4f71e8323"
+    },
+    {
+      "path": "lib/adafruit_httpserver/status.mpy",
+      "size": 1159,
+      "sha256": "2a08e2b8d0386b6f72e9d2a7b5a6a53ca80dd620087f78ed535126f8c8667459"
+    },
+    {
+      "path": "lib/adafruit_ntp.mpy",
+      "size": 1242,
+      "sha256": "cc7e1654cd069b860dbe512d26c536ce74b1d350567acb3e3e112d425f0f938b"
+    },
+    {
+      "path": "lib/adafruit_requests.mpy",
+      "size": 7028,
+      "sha256": "a744ff852cd82568b693fe6df62f1512da53a586381014f9c86ed6d162269adf"
+    },
+    {
+      "path": "module_flasher.mpy",
+      "size": 3724,
+      "sha256": "46c0504c24240d947157552b297babd2ba853ff81715a10307c4cb8d019e5e0f"
+    },
+    {
+      "path": "noknok.mpy",
+      "size": 68034,
+      "sha256": "7cbb47246bac4c77de6ed79188bc80fd01e9dcaa88040b3dfae9d7280d634ade"
+    },
+    {
+      "path": "noknok_ble.mpy",
+      "size": 3164,
+      "sha256": "87ae2f0c783dd705737aa076750c8d3891e46c3973b7c3dcf6cd377124848564"
+    },
+    {
+      "path": "noknok_ble_session.mpy",
+      "size": 2902,
+      "sha256": "05be18bcc8f1a8685b190c4e685d27c5816404fb9f8d990b78e53b4d2d0f0e28"
+    },
+    {
+      "path": "noknok_board.mpy",
+      "size": 2708,
+      "sha256": "73b84f96baddd56635917d724752d81a7f3b0d21c04a54578ed4f3a67a2b24fe"
+    },
+    {
+      "path": "noknok_feeds.mpy",
+      "size": 5823,
+      "sha256": "7971523620f94d9f81b34dcc3391c8f64d2dc52432b7019bb641fc39dbf3aa44"
+    },
+    {
+      "path": "noknok_fetch.mpy",
+      "size": 2124,
+      "sha256": "ae209864a88e3be31e0520e0ec807b972b8db5aff46bab73387278ae7bdd33f2"
+    },
+    {
+      "path": "noknok_main.mpy",
+      "size": 45650,
+      "sha256": "b2a3aa3678663aa103fd765ad8d6e7cce79daaf040f417d96540b15386549e06"
+    },
+    {
+      "path": "noknok_rpc.mpy",
+      "size": 10007,
+      "sha256": "29818aebad9b11d5ec2885927d7d877d8d32beaa5ab003cdd5b2cdb37a75d003"
+    },
+    {
+      "path": "noknok_thirdparty.mpy",
+      "size": 4935,
+      "sha256": "608bcacbdf0f6c0c1d5e54285f8d94bee067003e3f0709a377af580b4daef41d"
+    },
+    {
+      "path": "noknok_tp_ads1115.mpy",
+      "size": 1216,
+      "sha256": "26d7ba97f5f549b79b4f544f0916ecb5e092e1ea970d41096be854d07e099103"
+    },
+    {
+      "path": "noknok_tp_info.mpy",
+      "size": 1935,
+      "sha256": "94f0429ba35bb98a7f162ff2cff73dfcbe1457424ebbda0e498b2a45ee8cca67"
+    },
+    {
+      "path": "noknok_tp_lsm6dsox.mpy",
+      "size": 1302,
+      "sha256": "87ad17ac9b7149be4ed665d96b56663617a3348c89c89b4b094a02c2ea332bee"
+    },
+    {
+      "path": "noknok_tp_msa311.mpy",
+      "size": 1036,
+      "sha256": "cda07573c7fe812dcfe13ccaf8d2e198bac4e67a0d166017270d812d2c31b1b7"
+    },
+    {
+      "path": "noknok_tp_rpc.mpy",
+      "size": 2106,
+      "sha256": "3ac8889e06b2c9800fcfc4e441fbe3a0f01ab05f9d8d71c8793fc01a1876f23c"
+    },
+    {
+      "path": "noknok_tp_soldered_pir.mpy",
+      "size": 691,
+      "sha256": "a4b10ebe92fc9a11887bb8b0a081d896a7972631b3d126677b371dcfe57b1539"
+    },
+    {
+      "path": "noknok_tp_ssd1306.mpy",
+      "size": 1778,
+      "sha256": "b2d96ad278216479fdbfeac577f7a5ed2a497d9ccfc81770e8b3c5925e259136"
+    },
+    {
+      "path": "noknok_tp_tmp102.mpy",
+      "size": 986,
+      "sha256": "da501dc989f547ce60a2fc0cdddbe5fb0fdd9c5dfd67709463b7deb56220ae6e"
+    },
+    {
+      "path": "noknok_tp_veml7700.mpy",
+      "size": 1639,
+      "sha256": "4054903f1cce8b578fdc2b53131addd68dd608b0b768bf14c158b0ee9bb40da3"
+    },
+    {
+      "path": "noknok_usb.mpy",
+      "size": 9528,
+      "sha256": "c3b4daf15e0e107a3e0f0501180e4f719f13faf9f6735c8419b4c7c50aaeb53c"
+    },
+    {
+      "path": "safemode.py",
+      "size": 2151,
+      "sha256": "29e0ad49166b378b7002f48f9b3f2c339213cf69c499532ad5775fcc9c6e8e66"
+    },
+    {
+      "path": "settings.toml",
+      "size": 2001,
+      "sha256": "af3b0802f5182d0eeac4f790e76319bacd17174dba53f375b66c761a01a91919"
+    },
+    {
+      "path": "x25519.mpy",
+      "size": 663,
+      "sha256": "831e07bf1625a02607ff882d318e52bcc6c1ed0feb46d330f357fa38381905bf"
+    }
+  ]
+}
