@@ -5,7 +5,7 @@ permalink: /app-privacy/
 
 # noknok App — Privacy Policy
 
-**Last updated: 17 November 2026**
+**Last updated: 6 December 2026**
 
 This Privacy Policy explains how the **noknok** mobile application ("the app", "we",
 "us", "our") handles information. The app is provided by noknok (Christopher Houben,
@@ -54,6 +54,16 @@ It uses the permission only to read the Wi-Fi network name, compares it on your 
 the network your noknok device was given, and shows a hint if they differ. The name is not
 stored and not sent to noknok or anyone else. You can decline: setup still works, you
 just get a more general hint.
+
+**Bluetooth (optional, only for noknok devices that support it).** For these devices the
+app can set up your Wi-Fi over Bluetooth instead of the device's own Wi-Fi hotspot. For
+this it asks for Android's "Nearby devices" permission (on Android 11 and older, the
+location permission instead, because Android requires it for Bluetooth scanning). The app
+uses Bluetooth only to find noknok devices near you and to send them your Wi-Fi details
+through an encrypted connection protected by a setup code. It never uses Bluetooth to work
+out your position, and it does not store anything about the devices it finds. Nothing is
+sent to noknok or anyone else. You can decline: setup then works over the device's own
+Wi-Fi hotspot, as before.
 
 ## Data sharing
 
