@@ -10,7 +10,7 @@ Configurator. The source of truth lives in the **Ecosystem** repo:
 To update the live tool: in the Ecosystem repo run `npm run build` (regenerates `app.js`),
 then copy `index.html` + `app.js` here and commit. Never hand-edit `app.js` (minified bundle).
 
-Frozen releases are tagged in Ecosystem (`housing-configurator-v6`, …). This deploy = Ecosystem b24f929 (2026-12-10, DEV-360).
+Frozen releases are tagged in Ecosystem (`housing-configurator-v6`, …). This deploy = Ecosystem 13e8d1b (2026-12-10: vents, feet, ears, inner walls, wall screws, logo sizes + rotation).
 
 Boards and their dimensions are read live from `Ecosystem/mechanical/housing-list.json`, so a new board needs no
 deploy. Deploy again after a code change, and now and then to refresh the built-in offline copy.

@@ -109,9 +109,12 @@ box and no module can be placed on them, so leave room for the label when you ar
 
 ### noknok branding
 
-The **noknok logo** is embossed on the top cover so your build proudly shows it's part of the ecosystem.
-It's added automatically in a spare tile — switch **Click an empty cell to…** to **✳ noknok logo** to move
-it to a tile you like, or click it again to remove it. Totally up to you.
+The **noknok logo** is debossed on the top cover so your build proudly shows it's part of the ecosystem.
+A small one is added automatically in a spare tile. Switch **Click an empty cell to…** to **✳ logo** to add
+more, and pick a size first: the square "nok/nok" mark at **1×1** or **2×2 cm**, or the one-line "noknok"
+wordmark at **2×1** or **3×1 cm**. Click an empty tile and the logo field grows up and to the right from it.
+**Drag** a logo to move it. **Click** it to select it, then use **⟳ rotate** or **🗑 remove** under
+*Selected module or logo*. Totally up to you.
 
 ### 3. Shape the box
 
@@ -135,6 +138,24 @@ are placed. **Click directly on a wall** of the box to add whichever is selected
   that hold the two covers shut. Add a couple around the box.
 
 Keep power slots and latches on **separate walls** so they don't clash.
+
+### Extras (optional)
+
+Under **Extras on a wall**, click a wall to add:
+
+- **≡ Vents** (green) — three upright slots to let warm air out.
+- **▬ Foot** (grey) — a little rail on the outside with a round pocket for an **8 mm felt glider**. Put feet
+  on one side and the box can stand on that side.
+- **⊙ Ear** (yellow) — a screw tab on the bottom cover, to mount the box on a wall from the outside
+  (3.5 mm countersunk screws).
+- **┃ Inner wall** — click a dashed grid line **inside** the box to split it into chambers, for example to
+  keep a temperature sensor away from the warm PicoHub. An inner wall can't run through a board. It can
+  carry vents, a power slot (a cable notch) or a cable opening, so cables can still pass.
+
+To hide the screws completely, switch **Click an empty cell to…** to **🔩 wall screw** and click anywhere
+in the box, even under a module, to add a countersunk screw hole in the bottom cover. It can't go under a
+column or a cable hook (it turns red). Screw the empty bottom cover to the wall, press the boards on, then
+click the top cover on.
 
 ### 5. Generate and download
 
@@ -165,7 +186,8 @@ objects/parts" also splits them.)
 
 Not finished, or want to reuse a layout? Up in the left panel under **Design file**, click **💾 save** to
 download your current 2D layout as a small `.json` file, and **📂 load** to open it again later — it
-restores everything (modules, box shape, power slots, latches, joins, labels, cable mushrooms) so you can
+restores everything (modules, box shape, power slots, latches, joins, labels, cable mushrooms, logos,
+extras) so you can
 keep editing. It's also an easy way to share a design with someone else. (Loading only accepts noknok
 design files and quietly ignores anything it doesn't recognise.)
 
