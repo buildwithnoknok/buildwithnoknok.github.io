@@ -42,6 +42,24 @@ grid. The number next to each name (e.g. `20×20`) is its size in millimetres. S
 modules today: **buzzer, knob, LED button, USB LEDs, USB LEDs 16x, display, PicoHub, and
 PicoHub OLD** (the earlier passive Pico carrier).
 
+Under **Third-party boards** you find sensor boards from other makers that plug into the same
+Qwiic / STEMMA QT cable:
+
+| Board | Made for | What the lid gets |
+|---|---|---|
+| **PIR sensor** | Soldered PIR with easyC V1.1.0 | a round opening; the lens sticks out about 11 mm |
+| **MSA311 motion** | Adafruit 5309 | nothing, the board is clamped firmly so it feels bumps |
+| **VEML7700 light** | Adafruit 4162, the version with two sockets | a small round opening over the sensor |
+| **TMP102 temp.** | SparkFun SEN-16304 | air holes, and a ring inside that keeps the box's warm air away |
+
+These four are **new and not test-printed yet**. They are made for boards without a soldered pin
+header, and copies from other makers can differ, so check the size and the holes first. All openings
+are in the front, so stand the box up if a PIR sensor should look into the room. Keep the TMP102 at
+least 20 mm away from the PicoHub, which runs warm; the tool reminds you. Like the PicoHub, the MSA311,
+VEML7700 and TMP102 have their sockets on top: leave about 1 cm free in front of them for the cable.
+
+The tool loads its board list when you open the page, so new boards can appear at any time.
+
 Both LED modules also come as a **+dome** version. Its lid has a screw thread: you print a
 dome (clear/translucent, or the honeycomb one in any colour) and screw it in from the top.
 The round **USB LEDs 16x** uses a smaller dome (ø44, on a 50×50 tile) than the square
