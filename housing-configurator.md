@@ -28,7 +28,7 @@ makes placing modules easier.
 
 ## How it works
 
-The configurator lays out your modules on a **10 mm grid** (every cell = 10 mm), then
+The configurator lays out your modules on a **5 mm grid** (every cell = 5 mm), then
 builds one box with a **front cover** and a **back cover** of the same height. Inside,
 each module is held by small **columns** that clamp its circuit board and line its
 payload (buzzer grille, knob shaft, button, LED window…) up with an opening in the front.
@@ -72,6 +72,13 @@ dotted outline on the tile. Because a box has a single uniform height, adding a 
 raises the height of every module sharing that box — the tool will tell you when that
 happens, and you can always give the PicoHub its own box and join the two with a dovetail.
 Its lid gets a ventilation grille over the whole board.
+
+**Sunk LED button.** Select an LED button and move the **sink** slider (0 = normal, 2 to 8 mm). The
+button then sits deeper in the box and the keycap grows out of a neat square well instead of floating
+above the switch: at 5 mm the keycap edge is level with the lid, at 7 mm the switch is hidden. A sunk
+LED button needs a 25×25 tile, so leave 5 mm more room around it. Any keycap whose skirt stays within
+18.8 × 18.8 mm fits: see the [keycap envelope](https://github.com/buildwithnoknok/Ecosystem/blob/main/mechanical/keycap-envelope.md)
+and the default noknok keycaps in [Ecosystem/mechanical/keycaps](https://github.com/buildwithnoknok/Ecosystem/tree/main/mechanical/keycaps).
 
 The PicoHub has two USB-C ports that look the same, so the tile names them: **POWER** (the
 power input, bottom edge) and **HOST** (the USB host port, top edge). Click a **power slot**
@@ -137,7 +144,10 @@ are placed. **Click directly on a wall** of the box to add whichever is selected
 - 🔒 **Latch** (orange) — switch the toggle to *latch*, then click walls to add clips
   that hold the two covers shut. Add a couple around the box.
 
-Keep power slots and latches on **separate walls** so they don't clash.
+Every wall feature (power slot, latch, dovetail, cable opening, vents, feet, ears) is 10 mm long, so it
+takes **two 5 mm wall cells**: click the left or right half of a cell to choose which neighbour it shares.
+A wall only 5 mm long is too short and the tool tells you so. Keep power slots and latches apart so they
+don't clash; a new feature replaces one it overlaps.
 
 ### Extras (optional)
 
@@ -189,7 +199,9 @@ download your current 2D layout as a small `.json` file, and **📂 load** to op
 restores everything (modules, box shape, power slots, latches, joins, labels, cable mushrooms, logos,
 extras) so you can
 keep editing. It's also an easy way to share a design with someone else. (Loading only accepts noknok
-design files and quietly ignores anything it doesn't recognise.)
+design files and quietly ignores anything it doesn't recognise.) Design files saved before the 5 mm grid
+(December 2026) do not open any more; the old 10 mm version is kept in the Ecosystem repo
+(`mechanical/housing-configurator/V8/`) if you need one.
 
 ---
 
@@ -210,7 +222,7 @@ Like power slots and latches, you add these by **clicking a wall**:
 ### Line them up
 
 Because you design each box separately, *you* place the joint — and the two boxes have to match.
-The 10 mm grid makes this easy: put a **male** rail on one box, and a **female** groove at the
+The 5 mm grid makes this easy: put a **male** rail on one box, and a **female** groove at the
 **mirror position** on the wall of the other box that will face it. Do the same with a **cable
 opening** on each box if you want to route wiring across.
 
