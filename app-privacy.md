@@ -5,7 +5,7 @@ permalink: /app-privacy/
 
 # noknok App — Privacy Policy
 
-**Last updated: 6 December 2026**
+**Last updated: 24 December 2026**
 
 This Privacy Policy explains how the **noknok** mobile application ("the app", "we",
 "us", "our") handles information. The app is provided by noknok (Christopher Houben,
@@ -13,47 +13,87 @@ Switzerland). If you have any questions, contact us at **christopher@noknok.app*
 
 ## Short version
 
-The noknok app does **not** collect, store, or share any personal data on our servers.
-There are no user accounts, no analytics, no advertising, and no third-party tracking.
-The only sensitive information the app handles — your Wi-Fi network name and password —
-is entered by you and sent **directly to your own noknok device** on your local network
-so that the device can connect to your Wi-Fi. We never receive or store it.
+noknok does **not** receive or store any personal data from the app. There are no user
+accounts, no advertising, and we do not track you. Your Wi-Fi network name and password are
+sent **directly to your own noknok device**, so that it can connect to your Wi-Fi. The setup
+code of your device is saved only by the app on your phone. We never receive any of these.
+
+One part of the app comes from Google: the scanner for the setup code. It reads the code on
+your phone, but it sends technical usage data to Google (see "Code scanner" below). You can
+type the code instead.
 
 ## What the app does
 
 The noknok app helps you set up and configure noknok modular hardware. To do this it:
 
 - **Downloads public product information** (product catalogues and configuration files)
-  from the internet. This is an ordinary download and sends no personal information about
-  you.
+  from GitHub, where we publish it. As with any download, GitHub sees your IP address. The
+  app adds no information about you.
 - **Sends your Wi-Fi network name (SSID) and password to your own noknok device** over
   your local network, so the device can join your Wi-Fi. This information goes only to
   your device — not to noknok or any third party — and is not stored by us.
+- **Sends the time and time zone offset of your phone to your noknok device**, so that its
+  clock is right.
 
 ## Information we collect
 
-**None.** The app does not collect personal data, does not require an account, and
-contains no analytics, advertising, or tracking technologies.
+**noknok collects none.** The app sends no personal data to us, does not require an account,
+and contains no advertising. The only part that sends usage data to another company is
+Google's code scanner, described next.
+
+## Code scanner (Google)
+
+Some noknok devices have a setup code on their label. You can type it, or scan it with
+Google's code scanner, which is part of Google Play services on your phone.
+
+- Google's scanner opens the camera, not our app. Our app has no camera permission and gets
+  only the text of the code.
+- The camera image is processed on your phone. Google states that it stores neither the image
+  nor the result.
+- Google does receive technical data about the use of the scanner: information about your
+  phone and the app, device or other identifiers, performance, zoom and position of the code
+  in the picture, events and error codes. Google uses it for diagnostics and usage analytics
+  and sends it encrypted. noknok does not receive it. Details:
+  [Google's ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure)
+  and [Google's Privacy Policy](https://policies.google.com/privacy).
+- Google Play may download the scanner when the app is installed.
+
+If you type the code, the scanner is not opened.
+
+## What the app saves on your phone
+
+The app saves these in its own storage on your phone, and does not send them to noknok:
+
+- the setup code of each device you set up with one, so that you do not have to enter it again
+- a secret key for each paired device and a random ID for this app, so that your device
+  accepts changes only from phones it knows
+- the IDs of your noknok devices and the product installed on them
+- a copy of the public product list, and which permission questions you have answered
+
+If Android's backup is switched on, your phone may include this data in your own Google
+backup. Uninstalling the app or clearing its data in Android's settings removes it from the
+phone.
 
 ## Wi-Fi credentials
 
-When you set up a device, you may enter your Wi-Fi network name and password. The app
-transmits these **only** to the noknok device you are setting up, on your local network.
-noknok does not receive, log, or store your Wi-Fi credentials.
+When you set up a device or change its Wi-Fi, you may enter your Wi-Fi network name and password. The app
+transmits these **only** to that noknok device, directly or on your local network, and does
+not save the password on your phone. noknok does not receive, log, or store your Wi-Fi credentials.
 
 ## Permissions
 
 The app uses your device's **internet / local network access** solely to (a) download
 public product files and (b) communicate with your noknok device during setup. It does
-not access your contacts, photos, microphone, or camera.
+not access your contacts, photos, or microphone, and it has no camera permission (see "Code
+scanner" above).
 
 **Location permission (optional).** To tell you which Wi-Fi network your phone is on,
 the app asks for Android's location permission, because Android only reveals the Wi-Fi
-network name to apps that hold it. The app never reads your position (GPS or otherwise).
-It uses the permission only to read the Wi-Fi network name, compares it on your phone with
-the network your noknok device was given, and shows a hint if they differ. The name is not
-stored and not sent to noknok or anyone else. You can decline: setup still works, you
-just get a more general hint.
+network names to apps that hold it. The app never reads your position (GPS or otherwise).
+It uses the permission only to read Wi-Fi network names: the one your phone is on, to show a
+hint if your noknok device was given a different one, and those nearby, to find the setup
+network of your noknok device. These names are not stored and not sent to noknok or anyone
+else. You can decline: setup still works, you just get more general hints.
 
 **Bluetooth (optional, only for noknok devices that support it).** For these devices the
 app can set up your Wi-Fi over Bluetooth instead of the device's own Wi-Fi hotspot. For
@@ -61,13 +101,18 @@ this it asks for Android's "Nearby devices" permission (on Android 11 and older,
 location permission instead, because Android requires it for Bluetooth scanning). The app
 uses Bluetooth only to find noknok devices near you and to send them your Wi-Fi details
 through an encrypted connection protected by a setup code. It never uses Bluetooth to work
-out your position, and it does not store anything about the devices it finds. Nothing is
+out your position. It saves only what is listed above for the devices you set up. Nothing is
 sent to noknok or anyone else. You can decline: setup then works over the device's own
 Wi-Fi hotspot, as before.
 
 ## Data sharing
 
-We do not sell, rent, or share any personal data, because we do not collect any.
+We do not sell, rent, or share any personal data, because we do not receive any. Google
+receives the scanner data described under "Code scanner".
+
+**Device report.** If a product stops working, the app can show a technical report from your
+device. You see the whole text, and it leaves your phone only if you tap "Share report" and
+choose where to send it.
 
 ## Children
 
@@ -88,3 +133,8 @@ reflected here before the affected features are released.
 ## Contact
 
 Questions about this Privacy Policy? Email **christopher@noknok.app**.
+
+---
+
+This page was written with the help of AI and is reviewed by a person. More:
+[Safety, license and use of AI](/safety-and-license/).
