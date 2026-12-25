@@ -5,7 +5,7 @@ permalink: /app-privacy/
 
 # noknok App — Privacy Policy
 
-**Last updated: 24 December 2026**
+**Last updated: 25 December 2026**
 
 This Privacy Policy explains how the **noknok** mobile application ("the app", "we",
 "us", "our") handles information. The app is provided by noknok (Christopher Houben,
@@ -34,6 +34,10 @@ The noknok app helps you set up and configure noknok modular hardware. To do thi
   your device — not to noknok or any third party — and is not stored by us.
 - **Sends the time and time zone offset of your phone to your noknok device**, so that its
   clock is right.
+- **Looks for security updates.** If you allow notifications, the app looks for security updates
+  for your noknok devices about once a day, also when it is closed. To do this it downloads a
+  public list from GitHub, which sees your IP address. The app adds no information about you or
+  your devices.
 
 ## Information we collect
 
@@ -68,6 +72,7 @@ The app saves these in its own storage on your phone, and does not send them to 
 - a secret key for each paired device and a random ID for this app, so that your device
   accepts changes only from phones it knows
 - the IDs of your noknok devices and the product installed on them
+- the name and software version of your noknok devices, to know whether an update is for them
 - a copy of the public product list, and which permission questions you have answered
 
 If Android's backup is switched on, your phone may include this data in your own Google
