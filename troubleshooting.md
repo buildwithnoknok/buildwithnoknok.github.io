@@ -78,11 +78,11 @@ Your device cannot do this update by itself.
 
 ### E12: A module update did not work {#e12}
 
-**What to do:** check that your WiFi has internet, then unplug your device and plug it in again to try once more. If the app offers **Update module**, tap it and keep your device plugged in. If it happens again, [contact us](#contact).
+**What to do:** check that your WiFi has internet, then unplug your device and plug it in again to try once more. If the app offers **Try the update again**, tap it and keep your device plugged in. If it fails again, unplug your device, put in another module of the same kind and plug it in again, or [contact us](#contact).
 
 ### E13: A module stopped during an update {#e13}
 
-**What to do:** unplug your device for 10 seconds and plug it in again. If the message stays, [contact us](#contact).
+**What to do:** if the app offers **Update module** (or **Try the update again**), tap it. Your WiFi needs internet for this, and your device must stay plugged in. Otherwise unplug your device for 10 seconds and plug it in again. If the message stays, [contact us](#contact).
 
 ### E14: A different module was found {#e14}
 
@@ -168,7 +168,7 @@ This can happen when power is cut at an unlucky moment.
 
 ## New WiFi {#new-wifi}
 
-New router or new password? Unplug your device, plug it in again, wait 3 minutes, then connect with the app within the next 10 minutes. You need the setup code of your device.
+New router or new password? Unplug your device, plug it in again, wait 3 minutes, then connect with the app within the next 10 minutes. You need the setup code of your device. No setup code? [Contact us](#contact).
 
 ---
 
