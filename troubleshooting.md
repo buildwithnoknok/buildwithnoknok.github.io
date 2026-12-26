@@ -183,7 +183,7 @@ New router or new password? Unplug your device, plug it in again, wait 3 minutes
 
 ## Contact {#contact}
 
-Write to us through [noknok.app](https://www.noknok.app). Tell us the code, your product and what happened. If the app offers **Share report**, send the report along.
+Write to [help@noknok.app](mailto:help@noknok.app). Tell us the code, your product and what happened. If the app offers **Share report**, send the report along.
 
 See also: [Safety, license and use of AI](/safety-and-license/) · [App privacy policy](/app-privacy/)
 
