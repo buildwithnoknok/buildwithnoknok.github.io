@@ -23,6 +23,10 @@ You want to use noknok modules to build a product, prototype, or kit and program
 
 **Start here:**
 
+- **Run your own product on your brain**  
+  Pair your computer, install your own script from your GitHub, and go back to a noknok product at any time.  
+  → [Build your own product on your brain](https://github.com/buildwithnoknok/Ecosystem/blob/main/software/own-product.md)
+
 - **Want to vibecode your own product?** 🤖  
   Point your AI assistant (ChatGPT, Claude, Gemini, ...) at the URL below. It then knows everything it needs to start building a noknok product with you: the modules and their Python API, the product manifest, rules, example products, and how to check and publish the result.  
   → [`https://raw.githubusercontent.com/buildwithnoknok/Ecosystem/main/software/agent-guide/llms.txt`](https://raw.githubusercontent.com/buildwithnoknok/Ecosystem/main/software/agent-guide/llms.txt)  
