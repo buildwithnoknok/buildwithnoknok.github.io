@@ -5,7 +5,7 @@ permalink: /app-privacy/
 
 # noknok App — Privacy Policy
 
-**Last updated: 25 December 2026**
+**Last updated: 28 December 2026**
 
 This Privacy Policy explains how the **noknok** mobile application ("the app", "we",
 "us", "our") handles information. The app is provided by noknok (Christopher Houben,
@@ -73,10 +73,13 @@ The app saves these in its own storage on your phone, and does not send them to 
   accepts changes only from phones it knows
 - the IDs of your noknok devices and the product installed on them
 - the name and software version of your noknok devices, to know whether an update is for them
+- the last settings of your noknok devices, so that the app can put them back if a power cut deletes
+  them
 - a copy of the public product list, and which permission questions you have answered
 
-If Android's backup is switched on, your phone may include this data in your own Google
-backup. Uninstalling the app or clearing its data in Android's settings removes it from the
+From app version 1.30.1 on, this data is left out of your Google backup. It is copied only when you
+move your data directly from an old phone to a new one. With an older app version it may be in your
+Google backup, if Android's backup is switched on. Uninstalling the app or clearing its data in Android's settings removes it from the
 phone.
 
 ## Wi-Fi credentials
