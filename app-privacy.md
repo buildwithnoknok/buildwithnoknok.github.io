@@ -78,6 +78,8 @@ The app saves these in its own storage on your phone, and does not send them to 
 - the last settings of your noknok devices, so that the app can put them back if a power cut deletes
   them
 - a copy of the public product list, and which permission questions you have answered
+- a smaller copy of the last picture you chose for a problem report, until you choose another one
+  or the app's temporary files are cleared
 
 From app version 1.30.1 on, this data is left out of your Google backup. It is copied only when you
 move your data directly from an old phone to a new one. With an older app version it may be in your
@@ -94,7 +96,8 @@ not save the password on your phone. noknok does not receive, log, or store your
 
 The app uses your device's **internet / local network access** solely to (a) download
 public product files and (b) communicate with your noknok device during setup. It does
-not access your contacts, photos, or microphone, and it has no camera permission (see "Code
+not access your contacts or microphone. It sees a photo only if you choose one for a problem
+report, and it has no camera permission (see "Code
 scanner" above).
 
 **Location permission (optional).** To tell you which Wi-Fi network your phone is on,
@@ -121,9 +124,8 @@ We do not sell, rent, or share any personal data. We receive only what you send 
 a problem report. Google
 receives the scanner data described under "Code scanner".
 
-**Device report.** If a product stops working, the app can show a technical report from your
-device. You see the whole text, and it leaves your phone only if you tap "Share report" and
-choose where to send it. If you tap "Send to noknok", your own mail app opens with the
+**Device report.** If something goes wrong, the app can show a technical report. You see the
+whole text, and it leaves your phone only if you send or share it yourself. If you tap "Send to noknok", your own mail app opens with the
 report (app and phone model, device name and home network address, module serial numbers, power
 and error details), your description and the picture you chose; we receive it only when you send
 that mail, and we use it only to help you.
@@ -135,8 +137,8 @@ anyone.
 
 ## Security
 
-Because the app stores no personal data on our servers, there is no personal data for us
-to lose. Communication with your noknok device happens on your own local network.
+The app stores no personal data on our servers. If you send us a problem report, it is in our
+mailbox. Communication with your noknok device happens on your own local network.
 
 ## Changes to this policy
 
