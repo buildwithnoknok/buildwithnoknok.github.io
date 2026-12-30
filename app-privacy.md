@@ -42,7 +42,8 @@ The noknok app helps you set up and configure noknok modular hardware. To do thi
 
 ## Information we collect
 
-**noknok collects none.** The app sends no personal data to us, does not require an account,
+**noknok collects none**, unless you send us a problem report by mail. The app itself sends no
+personal data to us, does not require an account,
 and contains no advertising. The only part that sends usage data to another company is
 Google's code scanner, described next.
 
