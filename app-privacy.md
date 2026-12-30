@@ -5,7 +5,7 @@ permalink: /app-privacy/
 
 # noknok App — Privacy Policy
 
-**Last updated: 28 December 2026**
+**Last updated: 30 December 2026**
 
 This Privacy Policy explains how the **noknok** mobile application ("the app", "we",
 "us", "our") handles information. The app is provided by noknok (Christopher Houben,
@@ -120,7 +120,10 @@ receives the scanner data described under "Code scanner".
 
 **Device report.** If a product stops working, the app can show a technical report from your
 device. You see the whole text, and it leaves your phone only if you tap "Share report" and
-choose where to send it.
+choose where to send it. If you tap "Send to noknok", your own mail app opens with the
+report (app and phone model, device name and home network address, module serial numbers, power
+and error details), your description and the picture you chose; we receive it only when you send
+that mail, and we use it only to help you.
 
 ## Children
 
