@@ -68,7 +68,7 @@ Unplug your device before you plug a module in or out.
 
 A module your product used before did not answer.
 
-**What to do:** unplug your device, check that the module's cable is pushed in at both ends, then plug your device in again. If you swapped the module for another one, follow the question in the app.
+**What to do:** unplug your device, check that the module's cable is pushed in at both ends, then plug your device in again. If you swapped the module for another one, follow the question in the app. If the missing part is a light ring or another module on the USB port, try a stronger charger first: see [Which charger?](#which-charger)
 
 ### E11: A module needs a service update {#e11}
 
@@ -174,9 +174,9 @@ New router or new password? Unplug your device, plug it in again, wait 3 minutes
 
 ## Which charger? {#which-charger}
 
-- A USB-C phone charger is the usual choice. Larger products, with many lights, need a stronger one.
-- A charger with **USB Power Delivery (USB-PD)** is a good choice.
-- Use a **USB-C to USB-C** cable where you can. A cable with the older flat plug (USB-A) may limit how much power your device gets.
+- **Products with a light ring or another module on the USB port** (for example LEDs or LEDs 16x): use a USB-C charger with **5 V / 3 A** or with **USB Power Delivery (USB-PD)**, **15 W or more**. With a weaker one the lights can stay off, and the app says that a module is missing. A charger that says "5 V / 2 A" is often not enough.
+- **All other products:** a USB-C phone charger is the usual choice.
+- Use a **USB-C to USB-C** cable where you can. With the older flat plug (USB-A) your device gets less power, and lights on the USB port may stay off.
 - Do not power your device from a computer for everyday use.
 
 ---
