@@ -13,7 +13,8 @@ Switzerland). If you have any questions, contact us at **christopher@noknok.app*
 
 ## Short version
 
-noknok does **not** receive or store any personal data from the app. There are no user
+noknok does **not** receive or store any personal data from the app, unless you send us a
+problem report by mail. There are no user
 accounts, no advertising, and we do not track you. Your Wi-Fi network name and password are
 sent **directly to your own noknok device**, so that it can connect to your Wi-Fi. The setup
 code of your device is saved only by the app on your phone. We never receive any of these.
@@ -115,7 +116,8 @@ Wi-Fi hotspot, as before.
 
 ## Data sharing
 
-We do not sell, rent, or share any personal data, because we do not receive any. Google
+We do not sell, rent, or share any personal data. We receive only what you send us yourself in
+a problem report. Google
 receives the scanner data described under "Code scanner".
 
 **Device report.** If a product stops working, the app can show a technical report from your
