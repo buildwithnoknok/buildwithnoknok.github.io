@@ -9,6 +9,8 @@ Your noknok app can show a short code, such as **E2**. Find it below: what it me
 
 **Try this first:** unplug your device, wait 10 seconds, plug it in again.
 
+**Your device never shows its "noknok-setup" WiFi, or its setup does not finish?** [Recover my device](https://noknok.app/support/recover/) shows how to put its software back with a USB cable and a computer.
+
 - [Setting up and WiFi (E1 to E7)](#setting-up)
 - [Modules (E10 to E15)](#modules)
 - [Power and heat (E20 to E23)](#power-and-heat)
@@ -162,7 +164,7 @@ This can happen when power is cut at an unlucky moment.
 
 ### E50: The device setup is not complete {#e50}
 
-**What to do:** set your device up again with the app. If the message stays, [contact us](#contact).
+**What to do:** set your device up again with the app. If that does not help, try [Recover my device](https://noknok.app/support/recover/) or [contact us](#contact).
 
 ---
 
